@@ -15,7 +15,7 @@ Arrays have 4 functions for manipulating and reading them:
 `Example:`  
 `list = [1,2,3]`  
 `APND list,4`  
-`PRINT return #Output: [1,2,3,4]`  
+`PRINT return !Output: [1,2,3,4]`  
 
 
 ### GET-IDX  
@@ -24,7 +24,7 @@ Arrays have 4 functions for manipulating and reading them:
 `Example:`  
 `list = [1,2,3]`  
 `GET-IDX list,0`  
-`PRINT return #Output: 1`  
+`PRINT return !Output: 1`  
 
 
 ### SET-IDX  
@@ -33,7 +33,7 @@ Arrays have 4 functions for manipulating and reading them:
 `Example:`  
 `List = [1,2,3]`  
 `SET-IDX list,0,2`  
-`PRINT return #Output: [2,2,3]`  
+`PRINT return !Output: [2,2,3]`  
 
 ### POP  
 (Remove from array with index and shifts items in array, return list back)
@@ -41,7 +41,7 @@ Arrays have 4 functions for manipulating and reading them:
 `Example:`  
 `list = [1,2,3]`  
 `POP list,0`  
-`PRINT return #Output: [2,3]`  
+`PRINT return !Output: [2,3]`  
 
 ## Arithemetic Types (Int & Float)
 
