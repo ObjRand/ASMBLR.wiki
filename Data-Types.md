@@ -43,3 +43,15 @@ Arrays have 4 functions for manipulating and reading them:
 `POP list,0`  
 `PRINT return #Output: [2,3]`  
 
+## Arithemetic Types (Int & Float)
+
+### ADD (EX: ADD 1,2 OUTPUT: 3)
+### SUB (EX: SUB 1,2 OUTPUT: -1)
+### MUL (EX: MUL 2,2 OUTPUT: 4)
+### DIV (EX: DIV 4,2 OUTPUT: 2.0)
+### FDIV (EX: FDIV 4,2 OUTPUT: 2)
+### POW (EX: POW 4,2 OUTPUT: 16)
+### MOD (EX: MOD 5,2 OUTPUT: 1)
+
+
+
