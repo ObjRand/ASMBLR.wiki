@@ -53,5 +53,17 @@ Arrays have 4 functions for manipulating and reading them:
 ### POW (EX: POW 4,2 OUTPUT: 16)
 ### MOD (EX: MOD 5,2 OUTPUT: 1)
 
+## String
+You can print strings.  
+Example: `PRINT "Hello World!","\n"`  
 
+You can assign strings.
+Example: `test_var = "Hello World!"`
+
+## Bool
+You can print bools.  
+Example: `PRINT true,"\n"`  
+
+You can assign bools.
+Example: `test_var = false`
 
