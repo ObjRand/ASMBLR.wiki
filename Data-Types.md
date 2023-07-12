@@ -1,4 +1,3 @@
-# Data Types
 There are five standard data types:
 Array, Float, String, Int, Bool
 
