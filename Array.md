@@ -1,4 +1,13 @@
-## Arrays have 4 functions for manipulating and reading them:
+# Data Types
+There are five standard data types:
+Array, Float, String, Int, Bool
+
+If you want to convert a var from one data type to another, use the standard library: "convert"
+
+
+## Array
+
+Arrays have 4 functions for manipulating and reading them:
 
 ### APND  
 
