@@ -4,6 +4,11 @@ Array, Float, String, Int, Bool
 If you want to convert a var from one data type to another, use the standard library: "convert"
 
 
+## Converting Data
+Use TS to convert any data type to a string. (EX. TS 1 -> "1")  
+Use TI to convert some data types (STR, FLOAT) to a integer. (EX. TI "1" -> 1)  
+Use TF to convert some data types (STR, INT) to a integer. (EX. TI "1.0" -> 1.0)  
+
 ## Array
 
 Arrays have 4 functions for manipulating and reading them:
